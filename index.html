@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheffest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- nav section start -->
+    <nav class="lg:bg-black absolute w-full">
+        <div class="container">   
+            
+            <div class="navbar flex justify-between items-center h-[128px] font-figma">
+                
+                    <div class="logo mx-auto lg:mx-0">
+                        <img src="images/Logo.png" alt="Cheffest Logo" class="mx-auto ">
+                    </div>
+              
+                <div class="menu hidden lg:block">
+                    <ul class="flex gap-x-[24px] text-white">
+                        <li><a class=" hover:text-sky-500" href="">Welcome</a></li>
+                        <li><a class=" hover:text-sky-500" href="">Contact</a></li>
+                        <li><a class=" hover:text-sky-500" href="">Franchise</a></li>
+                        <li><a class=" hover:text-sky-500" href="">Our Menu</a></li>
+                    </ul>
+                </div>
+                <div class="hidden lg:block">
+                    <div class="icon flex gap-x-[30px]">
+                        <svg class="cursor-pointer hover:fill-sky-500" width="35" height="34" viewBox="0 0 35 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22.4102 33.9999C23.8111 33.9999 24.9468 32.8159 24.9468 31.3554C24.9468 29.8949 23.8111 28.7109 22.4102 28.7109C21.0093 28.7109 19.8737 29.8949 19.8737 31.3554C19.8737 32.8159 21.0093 33.9999 22.4102 33.9999Z" fill="white"/>
+                            <path d="M10.8126 33.9999C12.2135 33.9999 13.3492 32.8159 13.3492 31.3554C13.3492 29.8949 12.2135 28.7109 10.8126 28.7109C9.41167 28.7109 8.276 29.8949 8.276 31.3554C8.276 32.8159 9.41167 33.9999 10.8126 33.9999Z" fill="white"/>
+                            <path d="M5.87023 5.95407L5.58034 9.65631C5.52236 10.3665 6.05867 10.9559 6.73992 10.9559H28.9313C29.5401 10.9559 30.0474 10.4723 30.0909 9.83765C30.2794 7.16296 28.3226 4.98695 25.757 4.98695H7.94298C7.79803 4.32206 7.50814 3.68739 7.0588 3.1585C6.33406 2.35761 5.31943 1.88916 4.27581 1.88916H1.75373C1.15945 1.88916 0.666626 2.40294 0.666626 3.0225C0.666626 3.64206 1.15945 4.15584 1.75373 4.15584H4.27581C4.72515 4.15584 5.1455 4.35228 5.44989 4.68473C5.75428 5.03229 5.89922 5.48562 5.87023 5.95407Z" fill="white"/>
+                            <path d="M28.5858 13.2227H6.35087C5.74209 13.2227 5.24927 13.7062 5.19129 14.3258L4.66948 20.8991C4.46655 23.4832 6.40885 25.6894 8.88745 25.6894H25.0056C27.1798 25.6894 29.0931 23.8307 29.2525 21.564L29.7309 14.5071C29.7888 13.812 29.267 13.2227 28.5858 13.2227Z" fill="white"/>
+                            <rect x="20.3424" width="14.3242" height="14.9334" rx="7.1621" fill="#FF0000"/>
+                            <path d="M24.4235 11V9.79769L27.3789 7.19653C27.6302 6.96532 27.8411 6.75723 28.0113 6.57225C28.1843 6.38728 28.3154 6.20617 28.4046 6.0289C28.4938 5.84907 28.5384 5.65511 28.5384 5.44701C28.5384 5.2158 28.4829 5.0167 28.3721 4.84971C28.2613 4.68015 28.11 4.55042 27.9181 4.4605C27.7262 4.36802 27.5086 4.32177 27.2654 4.32177C27.0113 4.32177 26.7897 4.37058 26.6005 4.46821C26.4113 4.56583 26.2654 4.70584 26.1627 4.88825C26.06 5.07065 26.0086 5.28773 26.0086 5.5395H24.3424C24.3424 5.02312 24.4654 4.57482 24.7113 4.19461C24.9573 3.81439 25.3019 3.52023 25.7451 3.31214C26.1884 3.10405 26.6992 3 27.2775 3C27.8721 3 28.3897 3.10019 28.8302 3.30058C29.2735 3.49839 29.6181 3.77328 29.864 4.12524C30.11 4.4772 30.2329 4.88054 30.2329 5.33526C30.2329 5.63327 30.1708 5.92742 30.0465 6.21773C29.9248 6.50803 29.7073 6.83044 29.3938 7.18497C29.0802 7.53693 28.6384 7.95954 28.0681 8.45279L26.8559 9.58189V9.63584H30.3424V11H24.4235Z" fill="white"/>
+                        </svg>
+                        <svg class="cursor-pointer hover:fill-sky-500" width="33" height="34" viewBox="0 0 33 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16.125 29.7502C23.5578 29.7502 29.5833 23.7247 29.5833 16.2918C29.5833 8.859 23.5578 2.8335 16.125 2.8335C8.69213 2.8335 2.66663 8.859 2.66663 16.2918C2.66663 23.7247 8.69213 29.7502 16.125 29.7502Z" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M31 31.1668L28.1666 28.3335" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+              
+            </div>
+            <div class="lg:hidden">
+                <div class="flex justify-between ">
+                    <img src="images/bars.png" alt="">
+                    <img src="images/Cart.png" alt="">
+                </div> 
+            </div>
+        </div>
+    </nav>
+    <!-- nav section end -->
+    <!-- hero section start -->
+    <section class="bg-[url(/images/Background.png)] bg-cover bg-center bg-no-repeat h-[100vh]">
+        <div class="container">
+            <div class="hero pt-60 lg:pt-[220px]">
+                <h1 class="text-primary text-3xl lg:text-[66px] font-bold lg:w-[652px] "><span class="block">Welcome!</span>We Made Delicious Food for You</h1>
+                <p class="text-primary text-sm lg:text-[20px] lg:w-[510px]  mt-[10px] mb-[40px]">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                <button class="btn">Order Online</button>
+            </div>
+        </div>
+    </section>
+    <!-- hero section end -->
+    <!-- maker section start -->
+    <section>
+        <div class="container">
+            <div class="maker pt-[150px] ">
+                <div class="heading mx-auto text-center mb-[70px]">
+                    <h2 class="text-[50px] font-bold">Why We are Best Food Maker</h2>
+                    <p class="text-[20px]">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem scrambled it to make a type specimen book.</p>
+                </div>
+                <div class="content grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 items-center gap-x-[30px] gap-y-10">
+                    <div class="text">
+                        <p class="text-[18px] leading-[30px] mt-[25px]">It is a long established fact that a reader will be distracted layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The normal distribution of letters, as opposed to using 'Content  Many desktop publishing packages and web page editors search for 'lorem ipsum' will uncover many web sites still in  humour and the like. <span class="font-bold hover:text-sky-500 cursor-pointer">Read More</span></p>
+                    </div>
+                    <div class="image bg-[url(/images/maker.png)] bg-cover bg-center bg-no-repeat w-100% h-[430px]">
+                        <svg class="mt-[30%] ml-[42%]" width="92" height="92" viewBox="0 0 92 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="92" height="92" rx="46" transform="matrix(-1 0 0 1 92 0)" fill="url(#paint0_linear_1_450)"/>
+                            <path d="M66 46L36 63.3205L36 28.6795L66 46Z" fill="black"/>
+                            <defs>
+                            <linearGradient id="paint0_linear_1_450" x1="23.3286" y1="-58.5454" x2="147.635" y2="-13.0266" gradientUnits="userSpaceOnUse">
+                            <stop offset="0.110103" stop-color="white"/>
+                            <stop offset="1" stop-color="white"/>
+                            </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- maker section end -->
+    <!-- menu section start -->
+    <section>
+        <div class="container">
+            <div class="menu pt-[150px]">
+                <div class="menu_list mx-auto text-center mb-[70px]">
+                    <h2 class="text-[50px] font-bold">Our Best & Delicious Menu</h2>
+                    <div class="overflow-x-scroll lg:overflow-hidden overflow-y-hidden">
+                        <ul class="flex justify-between pt-10 text-white">
+                            <li><a class=" hover:border-[#E5E5E5] border-b-[3px] border-transparent rounded-b-md px-5 py-2" href="">All</a></li>
+                            <li><a class=" hover:border-[#E5E5E5] border-b-[3px] border-transparent rounded-b-md px-5 py-2" href="">Bread</a></li>
+                            <li><a class=" hover:border-[#E5E5E5] border-b-[3px] border-transparent rounded-b-md px-5 py-2" href="">Chiffon & Rolls</a></li>
+                            <li><a class=" hover:border-[#E5E5E5] border-b-[3px] border-transparent rounded-b-md px-5 py-2" href="">Donut</a></li>
+                            <li><a class=" hover:border-[#E5E5E5] border-b-[3px] border-transparent rounded-b-md px-5 py-2" href="">Pastry & Danish</a></li>
+                            <li><a class=" hover:border-[#E5E5E5] border-b-[3px] border-transparent rounded-b-md px-5 py-2" href="">Cakes</a></li>
+                            <li><a class=" hover:border-[#E5E5E5] border-b-[3px] border-transparent rounded-b-md px-5 py-2" href="">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="menu_content grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-[30px] gap-y-10 pt-20">
+                    <div class="bg-[#191919] rounded-[10px] p-5">
+                        <div class="img">
+                            <img src="images/Image_1.png" alt="" class="w-100% hover:scale-[1.3] duration-[2s] ease-in-out">
+                        </div>
+                        <div class="text">
+                            <h6>Naan Burger</h6>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+                        <div class="price flex justify-between items-center pt-[10px]">
+                            <div>
+                                <h6>$1.85</h6>
+                            </div>
+                            <div>
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="0.5" y="0.5" width="39" height="39" rx="19.5" stroke="white"/>
+                                    <path d="M11.6667 11.6667H13.1168C14.0168 11.6667 14.7251 12.4417 14.6501 13.3334L13.9584 21.6334C13.8417 22.9917 14.9167 24.1584 16.2834 24.1584H25.1584C26.3584 24.1584 27.4084 23.1751 27.5001 21.9834L27.9501 15.7334C28.0501 14.3501 27.0001 13.2251 25.6084 13.2251H14.8501" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M23.5417 28.3333C24.117 28.3333 24.5833 27.867 24.5833 27.2917C24.5833 26.7164 24.117 26.25 23.5417 26.25C22.9664 26.25 22.5 26.7164 22.5 27.2917C22.5 27.867 22.9664 28.3333 23.5417 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M16.8749 28.3333C17.4502 28.3333 17.9166 27.867 17.9166 27.2917C17.9166 26.7164 17.4502 26.25 16.8749 26.25C16.2996 26.25 15.8333 26.7164 15.8333 27.2917C15.8333 27.867 16.2996 28.3333 16.8749 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M17.5 16.6667H27.5" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-[#191919] rounded-[10px] p-5">
+                        <div class="img">
+                            <img src="images/Image_2.png" alt="" class="w-100% hover:scale-[1.1] hover:rotate-[-30deg] duration-[2s] ease-in-out">
+                        </div>
+                        <div class="text">
+                            <h6>Butter Chicken Taco</h6>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+                        <div class="price flex justify-between items-center pt-[10px]">
+                            <div>
+                                <h6>$1.15</h6>
+                            </div>
+                            <div>
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="0.5" y="0.5" width="39" height="39" rx="19.5" stroke="white"/>
+                                    <path d="M11.6667 11.6667H13.1168C14.0168 11.6667 14.7251 12.4417 14.6501 13.3334L13.9584 21.6334C13.8417 22.9917 14.9167 24.1584 16.2834 24.1584H25.1584C26.3584 24.1584 27.4084 23.1751 27.5001 21.9834L27.9501 15.7334C28.0501 14.3501 27.0001 13.2251 25.6084 13.2251H14.8501" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M23.5417 28.3333C24.117 28.3333 24.5833 27.867 24.5833 27.2917C24.5833 26.7164 24.117 26.25 23.5417 26.25C22.9664 26.25 22.5 26.7164 22.5 27.2917C22.5 27.867 22.9664 28.3333 23.5417 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M16.8749 28.3333C17.4502 28.3333 17.9166 27.867 17.9166 27.2917C17.9166 26.7164 17.4502 26.25 16.8749 26.25C16.2996 26.25 15.8333 26.7164 15.8333 27.2917C15.8333 27.867 16.2996 28.3333 16.8749 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M17.5 16.6667H27.5" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-[#191919] rounded-[10px] p-5">
+                        <div class="img">
+                            <img src="images/Image_3.png" alt="" class="w-100% hover:scale-[1.2] hover:rotate-[30deg] duration-[2s] ease-in-out">
+                        </div>
+                        <div class="text">
+                            <h6>Chicken Burger</h6>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+                        <div class="price flex justify-between items-center pt-[10px]">
+                            <div>
+                                <h6>$2.00</h6>
+                            </div>
+                            <div>
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="0.5" y="0.5" width="39" height="39" rx="19.5" stroke="white"/>
+                                    <path d="M11.6667 11.6667H13.1168C14.0168 11.6667 14.7251 12.4417 14.6501 13.3334L13.9584 21.6334C13.8417 22.9917 14.9167 24.1584 16.2834 24.1584H25.1584C26.3584 24.1584 27.4084 23.1751 27.5001 21.9834L27.9501 15.7334C28.0501 14.3501 27.0001 13.2251 25.6084 13.2251H14.8501" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M23.5417 28.3333C24.117 28.3333 24.5833 27.867 24.5833 27.2917C24.5833 26.7164 24.117 26.25 23.5417 26.25C22.9664 26.25 22.5 26.7164 22.5 27.2917C22.5 27.867 22.9664 28.3333 23.5417 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M16.8749 28.3333C17.4502 28.3333 17.9166 27.867 17.9166 27.2917C17.9166 26.7164 17.4502 26.25 16.8749 26.25C16.2996 26.25 15.8333 26.7164 15.8333 27.2917C15.8333 27.867 16.2996 28.3333 16.8749 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M17.5 16.6667H27.5" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-[#191919] rounded-[10px] p-5">
+                        <div class="img">
+                            <img src="images/Image_4.png" alt="" class="w-100% hover:scale-[1.2] duration-[2s] ease-in-out">
+                        </div>
+                        <div class="text">
+                            <h6>Cheese Chicken Naan</h6>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+                        <div class="price flex justify-between items-center pt-[10px]">
+                            <div>
+                                <h6>$2.50</h6>
+                            </div>
+                            <div>
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="0.5" y="0.5" width="39" height="39" rx="19.5" stroke="white"/>
+                                    <path d="M11.6667 11.6667H13.1168C14.0168 11.6667 14.7251 12.4417 14.6501 13.3334L13.9584 21.6334C13.8417 22.9917 14.9167 24.1584 16.2834 24.1584H25.1584C26.3584 24.1584 27.4084 23.1751 27.5001 21.9834L27.9501 15.7334C28.0501 14.3501 27.0001 13.2251 25.6084 13.2251H14.8501" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M23.5417 28.3333C24.117 28.3333 24.5833 27.867 24.5833 27.2917C24.5833 26.7164 24.117 26.25 23.5417 26.25C22.9664 26.25 22.5 26.7164 22.5 27.2917C22.5 27.867 22.9664 28.3333 23.5417 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M16.8749 28.3333C17.4502 28.3333 17.9166 27.867 17.9166 27.2917C17.9166 26.7164 17.4502 26.25 16.8749 26.25C16.2996 26.25 15.8333 26.7164 15.8333 27.2917C15.8333 27.867 16.2996 28.3333 16.8749 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M17.5 16.6667H27.5" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-[#191919] rounded-[10px] p-5">
+                        <div class="img">
+                            <img src="images/Image_5.png" alt="" class="w-100% hover:scale-[1.1] hover:rotate-[360deg] duration-[2s] ease-in-out">
+                        </div>
+                        <div class="text">
+                            <h6>3 Layer Burger</h6>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+                        <div class="price flex justify-between items-center pt-[10px]">
+                            <div>
+                                <h6>$4.99</h6>
+                            </div>
+                            <div>
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="0.5" y="0.5" width="39" height="39" rx="19.5" stroke="white"/>
+                                    <path d="M11.6667 11.6667H13.1168C14.0168 11.6667 14.7251 12.4417 14.6501 13.3334L13.9584 21.6334C13.8417 22.9917 14.9167 24.1584 16.2834 24.1584H25.1584C26.3584 24.1584 27.4084 23.1751 27.5001 21.9834L27.9501 15.7334C28.0501 14.3501 27.0001 13.2251 25.6084 13.2251H14.8501" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M23.5417 28.3333C24.117 28.3333 24.5833 27.867 24.5833 27.2917C24.5833 26.7164 24.117 26.25 23.5417 26.25C22.9664 26.25 22.5 26.7164 22.5 27.2917C22.5 27.867 22.9664 28.3333 23.5417 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M16.8749 28.3333C17.4502 28.3333 17.9166 27.867 17.9166 27.2917C17.9166 26.7164 17.4502 26.25 16.8749 26.25C16.2996 26.25 15.8333 26.7164 15.8333 27.2917C15.8333 27.867 16.2996 28.3333 16.8749 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M17.5 16.6667H27.5" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-[#191919] rounded-[10px] p-5">
+                        <div class="img">
+                            <img src="images/Image_6.png" alt="" class="w-100% hover:scale-[1.2] hover:rotate-[30deg] duration-[2s] ease-in-out">
+                        </div>
+                        <div class="text">
+                            <h6>Sandwich</h6>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+                        <div class="price flex justify-between items-center pt-[10px]">
+                            <div>
+                                <h6>$2.80</h6>
+                            </div>
+                            <div>
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="0.5" y="0.5" width="39" height="39" rx="19.5" stroke="white"/>
+                                    <path d="M11.6667 11.6667H13.1168C14.0168 11.6667 14.7251 12.4417 14.6501 13.3334L13.9584 21.6334C13.8417 22.9917 14.9167 24.1584 16.2834 24.1584H25.1584C26.3584 24.1584 27.4084 23.1751 27.5001 21.9834L27.9501 15.7334C28.0501 14.3501 27.0001 13.2251 25.6084 13.2251H14.8501" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M23.5417 28.3333C24.117 28.3333 24.5833 27.867 24.5833 27.2917C24.5833 26.7164 24.117 26.25 23.5417 26.25C22.9664 26.25 22.5 26.7164 22.5 27.2917C22.5 27.867 22.9664 28.3333 23.5417 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M16.8749 28.3333C17.4502 28.3333 17.9166 27.867 17.9166 27.2917C17.9166 26.7164 17.4502 26.25 16.8749 26.25C16.2996 26.25 15.8333 26.7164 15.8333 27.2917C15.8333 27.867 16.2996 28.3333 16.8749 28.3333Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M17.5 16.6667H27.5" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center pt-20">
+                <button class="btn">See All</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- menu section end -->
+    <!-- rating section start -->
+    <section>
+        <div class="container">
+            <div class="rating pt-[150px]">
+                <div class="mx-auto text-center pb-[60px]">
+                    <h2 class="text-[50px] font-bold">We believe in making quality food</h2>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-4 text-center pb-[30px]">
+                    <div class="">
+                        <h2 class="text-[56px] font-bold text-primary">2M+</h2>
+                        <p class="text-[18px] font-normal text-primary">Happy Customers</p>
+                    </div>
+                    <div class="">
+                        <h2 class="text-[56px] font-bold text-primary">98%</h2>
+                        <p class="text-[18px] font-normal text-primary">Customer Satisfaction</p>
+                    </div>
+                    <div class="">
+                        <h2 class="text-[56px] font-bold text-primary">20+</h2>
+                        <p class="text-[18px] font-normal text-primary">Our Branches</p>
+                    </div>
+                    <div class="">
+                        <h2 class="text-[56px] font-bold text-primary">100+</h2>
+                        <p class="text-[18px] font-normal text-primary">Total Employees</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- rating section end -->
+    <!-- franchisee section start -->
+    <section>
+        <div class="container">
+            <div class="franchisee pt-[150px]">
+                <div class="heading">
+                    <h2 class="text-[50px] font-semibold mx-auto text-center">Start The Adventure Today And Become a Franchisee</h2>
+                    <p class="text-[20px] font-normal mx-auto text-center mt-5 mb-15">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+                </div>
+                <div class="flex justify-center">
+                    <button class="btn">Become a Franchisee</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- franchisee section end -->
+    <!-- clients section start -->
+    <section class="py-[150px]">
+        <div class="container">
+            <div class="menu_list mx-auto text-center mb-[70px]">
+                <h2 class="text-[50px] font-bold">What Our Clients Are Saying</h2>
+            </div>
+            <div class="menu_content grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-[30px] gap-y-10 pt-20 pb-10">
+                <div class="w-[370px] h-[371px] bg-[#191919] rounded-[10px] p-8">
+                    <div class="flex items-center gap-x-3">
+                        <div>
+                            <img src="images/photo_1.png" alt="">
+                        </div>
+                        <div>
+                            <h6 class="text-lg font-bold text-white">Michal Gun</h6>
+                            <p class="text-sm font-normal text-white">Head of sales at Tesla</p>
+                            <img src="images/Stars.png" alt="">
+                        </div>
+                    </div>
+                    <div class="pt-5 pb-8">
+                        <img src="images/inverted.png" alt="">
+                    </div>
+                    <div>
+                        <p class="text-lg font-medium text-white">There are many variatioof passages of Lorem Ipsum ava but the majority If you are going to use a passage of Lorem Ipsum, you need tasure there isn't anything embarrassinhidden in believable.</p>
+                    </div>
+                </div>
+                <div class="w-[370px] h-[371px] bg-[#191919] rounded-[10px] p-8">
+                    <div class="flex items-center gap-x-3">
+                        <div>
+                            <img src="images/photo_2.png" alt="">
+                        </div>
+                        <div>
+                            <h6 class="text-lg font-bold text-white">Aleena White</h6>
+                            <p class="text-sm font-normal text-white">Accountant of Ozone</p>
+                            <img src="images/Stars.png" alt="">
+                        </div>
+                    </div>
+                    <div class="pt-5 pb-8">
+                        <img src="images/inverted.png" alt="">
+                    </div>
+                    <div>
+                        <p class="text-lg font-medium text-white">There are many variatioof passages of Lorem Ipsum ava but the majority If you are going to use a passage of Lorem Ipsum, you need tasure there isn't anything embarrassinhidden in believable.</p>
+                    </div>
+                </div>
+                <div class="w-[370px] h-[371px] bg-[#191919] rounded-[10px] p-8">
+                    <div class="flex items-center gap-x-3">
+                        <div>
+                            <img src="images/photo_3.png" alt="">
+                        </div>
+                        <div>
+                            <h6 class="text-lg font-bold text-white">Cries Lee</h6>
+                            <p class="text-sm font-normal text-white">CEO Of Montee</p>
+                            <img src="images/Stars.png" alt="">
+                        </div>
+                    </div>
+                    <div class="pt-5 pb-8">
+                        <img src="images/inverted.png" alt="">
+                    </div>
+                    <div>
+                        <p class="text-lg font-medium text-white">There are many variatioof passages of Lorem Ipsum ava but the majority If you are going to use a passage of Lorem Ipsum, you need tasure there isn't anything embarrassinhidden in believable.</p>
+                    </div>
+                </div>
+                <div class="w-[370px] h-[371px] bg-[#191919] rounded-[10px] p-8">
+                    <div class="flex items-center gap-x-3">
+                        <div>
+                            <img src="images/photo_1.png" alt="">
+                        </div>
+                        <div>
+                            <h6 class="text-lg font-bold text-white">Michal Gun</h6>
+                            <p class="text-sm font-normal text-white">Head of sales at Tesla</p>
+                            <img src="images/Stars.png" alt="">
+                        </div>
+                    </div>
+                    <div class="pt-5 pb-8">
+                        <img src="images/inverted.png" alt="">
+                    </div>
+                    <div>
+                        <p class="text-lg font-medium text-white">There are many variatioof passages of Lorem Ipsum ava but the majority If you are going to use a passage of Lorem Ipsum, you need tasure there isn't anything embarrassinhidden in believable.</p>
+                    </div>
+                </div>
+                <div class="w-[370px] h-[371px] bg-[#191919] rounded-[10px] p-8">
+                    <div class="flex items-center gap-x-3">
+                        <div>
+                            <img src="images/photo_2.png" alt="">
+                        </div>
+                        <div>
+                            <h6 class="text-lg font-bold text-white">Aleena White</h6>
+                            <p class="text-sm font-normal text-white">Accountant of Ozone</p>
+                            <img src="images/Stars.png" alt="">
+                        </div>
+                    </div>
+                    <div class="pt-5 pb-8">
+                        <img src="images/inverted.png" alt="">
+                    </div>
+                    <div>
+                        <p class="text-lg font-medium text-white">There are many variatioof passages of Lorem Ipsum ava but the majority If you are going to use a passage of Lorem Ipsum, you need tasure there isn't anything embarrassinhidden in believable.</p>
+                    </div>
+                </div>
+                <div class="w-[370px] h-[371px] bg-[#191919] rounded-[10px] p-8">
+                    <div class="flex items-center gap-x-3">
+                        <div>
+                            <img src="images/photo_3.png" alt="">
+                        </div>
+                        <div>
+                            <h6 class="text-lg font-bold text-white">Cries Lee</h6>
+                            <p class="text-sm font-normal text-white">CEO Of Montee</p>
+                            <img src="images/Stars.png" alt="">
+                        </div>
+                    </div>
+                    <div class="pt-5 pb-8">
+                        <img src="images/inverted.png" alt="">
+                    </div>
+                    <div>
+                        <p class="text-lg font-medium text-white">There are many variatioof passages of Lorem Ipsum ava but the majority If you are going to use a passage of Lorem Ipsum, you need tasure there isn't anything embarrassinhidden in believable.</p>
+                    </div>
+                </div>
+            </div>     
+        </div>
+    </section>
+    <!-- clients section end -->
+    <!-- support section start -->
+    <section class="bg-white py-20">
+        <div class="container">
+            <div class="support">
+                <div class="heading">
+                    <h2 class="text-[70px] font-bold text-black text-center">For more Support</h2>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-x-5 gap-y-5 pt-[50px]">
+                    <input type="email" placeholder="Enter Email" name="email" class="border-[1px] border-black rounded-full py-5 pl-8 pr-[400px]">
+                    <button class="btn bg-black text-white text-lg font-semibold hover:bg-white hover:text-black border-[1px] border-black">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- support section end -->
+    <!-- map section end -->
+    <section class="py-[150px]">
+        <div class="container grid grid-cols-1 lg:grid-cols-2 gap-y-10">
+            <div class="">
+                <h1 class="text-primary text-[50px] font-bold"><span class="block">Our Restaurants.</span>Where to Find Us?</h1>
+                <p class="text-primary text-[20px] font-normal mt-4 mb-[70px]">Want to have a superb meal in an exceptional setting with family, friends or work colleagues, here are the addresses of our restaurants.</p>
+                <button class="btn font-semibold">Find The Nearest Cheffest</button>
+            </div>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4341.065567864352!2d90.36718981989317!3d23.804852402321956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c1f2a4049aeb%3A0xcffebf50a8b322f!2sCreative%20IT%20Institute%2C%20Mirpur%20Branch!5e0!3m2!1sen!2sbd!4v1742180366460!5m2!1sen!2sbd" width="483" height="470"  style="border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+    <section class="py-[150px] bg-[#191919]">
+        <div class="container">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-[103px] gap-y-10">
+                <div>
+                    <ul>
+                        <li class="text-[24px] font-semibold"><a href="">Our Products</a></li>
+                        <li class="text-[18px] font-normal"><a href="">Our menus</a></li>
+                        <li class="text-[18px] font-normal"><a href="">Our burgers</a></li>
+                        <li class="text-[18px] font-normal"><a href="">Our times sides</a></li>
+                        <li class="text-[18px] font-normal"><a href="">Our naandwiches</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li class="text-[24px] font-semibold"><a href="">legal information</a></li>
+                        <li class="text-[18px] font-normal"><a href="">Legal Notice</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li class="text-[24px] font-semibold"><a href="">Contact us</a></li>
+                        <li class="text-[18px] font-normal"><a href="">Contacts</a></li>
+                        <li class="text-[18px] font-normal"><a href="">Our addresses</a></li>
+                        <li class="text-[18px] font-normal"><a href="">Become a Times Square franchisee</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div>
+                        <h6>We accept</h6>
+                    </div>
+                    <div class="flex items-center gap-x-5 py-7">
+                        <div>
+                            <img src="images/Mastercard.png" alt="">
+                        </div>
+                        <div>
+                            <img src="images/visa-logo.png" alt="">
+                        </div>
+                    </div>
+                    <div>
+                        <img src="images/American Express.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div>
+                <img src="" alt="">
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 justify-between pt-[128px]">
+                <div class="flex items-center gap-x-5">
+                    <div>
+                        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_1_752)">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M0 15.0838C0 22.5413 5.41625 28.7425 12.5 30V19.1663H8.75V15H12.5V11.6663C12.5 7.91625 14.9163 5.83375 18.3337 5.83375C19.4163 5.83375 20.5837 6 21.6663 6.16625V10H19.75C17.9163 10 17.5 10.9163 17.5 12.0837V15H21.5L20.8337 19.1663H17.5V30C24.5837 28.7425 30 22.5425 30 15.0838C30 6.7875 23.25 0 15 0C6.75 0 0 6.7875 0 15.0838Z" fill="white"/>
+                            </g>
+                            <defs>
+                            <clipPath id="clip0_1_752">
+                            <rect width="30" height="30" fill="white"/>
+                            </clipPath>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div>
+                        <svg width="29" height="24" viewBox="0 0 29 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M28.5539 3.17049C27.5101 3.63299 26.3889 3.94549 25.2101 4.08674C26.4264 3.35898 27.3363 2.21357 27.7701 0.864242C26.6274 1.54298 25.3768 2.02074 24.0726 2.27674C23.1956 1.34032 22.034 0.719649 20.768 0.511084C19.5021 0.302519 18.2028 0.517731 17.0717 1.12331C15.9406 1.72888 15.0411 2.69094 14.5128 3.86012C13.9846 5.0293 13.8571 6.34018 14.1501 7.58924C11.8347 7.47299 9.56967 6.87118 7.50192 5.82287C5.43416 4.77457 3.60994 3.30319 2.14764 1.50424C1.64764 2.36674 1.36014 3.36674 1.36014 4.43174C1.35958 5.39049 1.59568 6.33454 2.04748 7.18016C2.49929 8.02577 3.15284 8.74679 3.95014 9.27924C3.02548 9.24982 2.12123 8.99997 1.31264 8.55049V8.62549C1.31254 9.97017 1.77768 11.2735 2.62912 12.3142C3.48055 13.355 4.66585 14.0692 5.98389 14.3355C5.12612 14.5676 4.22681 14.6018 3.35389 14.4355C3.72576 15.5925 4.45013 16.6043 5.4256 17.3291C6.40106 18.054 7.57878 18.4557 8.79389 18.478C6.73118 20.0973 4.18375 20.9756 1.56139 20.9717C1.09686 20.9719 0.632732 20.9447 0.171387 20.8905C2.83323 22.602 5.93181 23.5103 9.09639 23.5067C19.8089 23.5067 25.6651 14.6342 25.6651 6.93924C25.6651 6.68924 25.6589 6.43674 25.6476 6.18674C26.7868 5.36296 27.77 4.34286 28.5514 3.17424L28.5539 3.17049Z" fill="white"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <svg width="30" height="24" viewBox="0 0 30 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M25.3964 2.61423C23.4839 1.75173 21.4339 1.11423 19.2901 0.751735C19.271 0.748069 19.2513 0.750431 19.2336 0.758494C19.2159 0.766556 19.2011 0.77992 19.1914 0.796735C18.9289 1.25798 18.6364 1.85923 18.4314 2.33423C16.1577 1.99453 13.8462 1.99453 11.5726 2.33423C11.3443 1.80781 11.0868 1.29451 10.8014 0.796735C10.7917 0.779713 10.7771 0.766047 10.7594 0.75756C10.7418 0.749073 10.722 0.746168 10.7026 0.749234C8.56011 1.11173 6.51011 1.74923 4.59636 2.61298C4.5799 2.61989 4.56594 2.63167 4.55636 2.64673C0.666363 8.36548 -0.399888 13.943 0.123863 19.4505C0.12532 19.464 0.129507 19.477 0.136169 19.4888C0.14283 19.5007 0.151828 19.511 0.162613 19.5192C2.4331 21.1723 4.96553 22.4315 7.65386 23.2442C7.6726 23.25 7.69265 23.25 7.71138 23.2442C7.73011 23.2384 7.74666 23.2271 7.75886 23.2117C8.33736 22.4381 8.84999 21.6173 9.29136 20.758C9.29749 20.7462 9.30102 20.7333 9.30172 20.7201C9.30241 20.7068 9.30026 20.6936 9.2954 20.6813C9.29054 20.669 9.28309 20.6578 9.27355 20.6486C9.26401 20.6394 9.25261 20.6324 9.24011 20.628C8.43262 20.3239 7.65022 19.9569 6.90011 19.5305C6.88663 19.5228 6.87528 19.5119 6.86706 19.4987C6.85884 19.4855 6.85402 19.4705 6.85303 19.4551C6.85204 19.4396 6.85491 19.4241 6.86138 19.41C6.86785 19.3959 6.87773 19.3836 6.89011 19.3742C7.04761 19.258 7.20511 19.1367 7.35511 19.0155C7.36862 19.0046 7.38488 18.9976 7.40209 18.9954C7.41931 18.9932 7.4368 18.9958 7.45261 19.003C12.3614 21.208 17.6776 21.208 22.5289 19.003C22.5447 18.9954 22.5624 18.9925 22.5799 18.9944C22.5973 18.9964 22.6139 19.0033 22.6276 19.0142C22.7776 19.1367 22.9339 19.258 23.0926 19.3742C23.1051 19.3834 23.1152 19.3955 23.1218 19.4095C23.1285 19.4235 23.1316 19.4389 23.1309 19.4544C23.1301 19.4699 23.1256 19.4849 23.1176 19.4982C23.1096 19.5115 23.0984 19.5226 23.0851 19.5305C22.3376 19.9605 21.5601 20.3242 20.7439 20.6267C20.7313 20.6313 20.7199 20.6385 20.7104 20.6478C20.7008 20.6571 20.6934 20.6683 20.6885 20.6808C20.6837 20.6932 20.6815 20.7065 20.6822 20.7198C20.6829 20.7331 20.6865 20.7461 20.6926 20.758C21.1426 21.6167 21.6576 22.4342 22.2239 23.2105C22.2356 23.2264 22.252 23.2383 22.2708 23.2446C22.2896 23.2508 22.3099 23.2512 22.3289 23.2455C25.0218 22.435 27.5584 21.1752 29.8314 19.5192C29.8425 19.5115 29.8518 19.5014 29.8587 19.4898C29.8656 19.4782 29.8699 19.4652 29.8714 19.4517C30.4964 13.0842 28.8239 7.55173 25.4351 2.64923C25.4268 2.6333 25.4131 2.62088 25.3964 2.61423ZM10.0251 16.0967C8.54761 16.0967 7.32886 14.7605 7.32886 13.1217C7.32886 11.4817 8.52386 10.1467 10.0251 10.1467C11.5376 10.1467 12.7451 11.493 12.7214 13.1217C12.7214 14.7617 11.5264 16.0967 10.0251 16.0967ZM19.9939 16.0967C18.5151 16.0967 17.2976 14.7605 17.2976 13.1217C17.2976 11.4817 18.4914 10.1467 19.9939 10.1467C21.5064 10.1467 22.7139 11.493 22.6901 13.1217C22.6901 14.7617 21.5076 16.0967 19.9939 16.0967Z" fill="white"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M0.25 2.5475C0.25 1.93817 0.492058 1.35379 0.922923 0.922925C1.35379 0.49206 1.93817 0.250003 2.5475 0.250003H25.45C25.752 0.24951 26.0511 0.308582 26.3302 0.423836C26.6093 0.539091 26.8629 0.708265 27.0766 0.921673C27.2902 1.13508 27.4597 1.38853 27.5752 1.66752C27.6908 1.9465 27.7502 2.24553 27.75 2.5475V25.45C27.7503 25.752 27.6911 26.0512 27.5757 26.3303C27.4603 26.6094 27.291 26.863 27.0775 27.0766C26.864 27.2903 26.6105 27.4597 26.3314 27.5752C26.0524 27.6908 25.7533 27.7502 25.4513 27.75H2.5475C2.24568 27.75 1.94682 27.6905 1.668 27.575C1.38917 27.4595 1.13584 27.2901 0.922481 27.0766C0.709122 26.8632 0.539915 26.6097 0.424528 26.3309C0.309142 26.052 0.249836 25.7531 0.25 25.4513V2.5475ZM11.135 10.735H14.8588V12.605C15.3963 11.53 16.7713 10.5625 18.8375 10.5625C22.7988 10.5625 23.7375 12.7038 23.7375 16.6325V23.91H19.7288V17.5275C19.7288 15.29 19.1913 14.0275 17.8263 14.0275C15.9325 14.0275 15.145 15.3888 15.145 17.5275V23.91H11.135V10.735ZM4.26 23.7388H8.27V10.5625H4.26V23.7375V23.7388ZM8.84375 6.265C8.85131 6.60835 8.79022 6.94974 8.66405 7.26915C8.53789 7.58856 8.34919 7.87955 8.10904 8.12504C7.86889 8.37054 7.58213 8.5656 7.26557 8.69876C6.94902 8.83193 6.60905 8.90053 6.26563 8.90053C5.9222 8.90053 5.58224 8.83193 5.26568 8.69876C4.94913 8.5656 4.66236 8.37054 4.42221 8.12504C4.18206 7.87955 3.99337 7.58856 3.8672 7.26915C3.74104 6.94974 3.67994 6.60835 3.6875 6.265C3.70234 5.59107 3.98048 4.94974 4.46236 4.47836C4.94423 4.00698 5.59153 3.74303 6.26563 3.74303C6.93972 3.74303 7.58702 4.00698 8.0689 4.47836C8.55077 4.94974 8.82891 5.59107 8.84375 6.265Z" fill="white"/>
+                        </svg>
+                    </div>
+                </div>
+                <div>
+                    <h6 class="text-[18px] font-normal">© 2024 Nayef All rights reserved.</h6>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

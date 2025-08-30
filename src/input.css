@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme{
+    --font-figma: "Open Sans", sans-serif;
+    --color-primary: #FFFFFF;
+    --color-secondary: #000000;
+    --breakpoint-*: initial;
+    --breakpoint-sm: 576px ;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 992px;
+    --breakpoint-xl: 1170px;
+}
+
+@utility container{
+    margin-inline: auto;
+    padding-inline: 1rem;
+}
+
+@layer base{
+    section{
+        @apply bg-black
+    }
+    
+    h1{
+        @apply text-white
+    }
+    
+    h2{
+        @apply text-white
+    }
+    h6{
+        @apply text-white text-2xl font-bold
+    }
+    p{
+        @apply text-white
+    }
+    a{
+        @apply text-white
+    }
+}
+
+@layer components{
+    .btn{
+        @apply bg-white  px-6  py-4 lg:px-[50px] lg:py-[20px] rounded-full text-sm lg:text-[18px] text-secondary
+    }
+}
